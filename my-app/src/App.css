@@ -1,0 +1,26 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+div {
+  margin: 10px;
+}
+
+h1 {
+  color: #333;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #b362af;
+  border-radius: 5px;
+  background: purple;
+  cursor: pointer;
+}
+
+button:hover {
+  background: pink;
+}
